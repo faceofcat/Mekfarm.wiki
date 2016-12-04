@@ -1,6 +1,6 @@
 # Welcome to the Mekfarm wiki!
 ###Item List:
-- machine block
+- [machine case](machine-case)
 - base filter
 - animal filter
 - animal (adult) filter
